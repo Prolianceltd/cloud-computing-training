@@ -6,28 +6,93 @@
   "steps": [
     {
       "file": "day4-observability-security-sre/lab-11.5-sbom/README.md",
-      "line": 5,
-      "description": "### Lab 11.5 — SBOM & scan\n\nSyft lists what's inside an image; Grype checks it for known vulnerabilities."
+      "description": "### Lab 11.5 — SBOM & scan\n\nSyft lists what's inside an image; Grype checks it for known vulnerabilities.",
+      "selection": {
+        "start": {
+          "line": 5,
+          "character": 1
+        },
+        "end": {
+          "line": 9,
+          "character": 48
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day4-observability-security-sre/lab-red-dashboard/README.md",
-      "line": 5,
-      "description": "### RED dashboard\n\nPrometheus and Grafana showing Rate, Errors and Duration for the sample app."
+      "description": "### RED dashboard\n\nPrometheus and Grafana showing Rate, Errors and Duration for the sample app.",
+      "selection": {
+        "start": {
+          "line": 5,
+          "character": 1
+        },
+        "end": {
+          "line": 9,
+          "character": 25
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day4-observability-security-sre/lab-red-dashboard/README.md",
-      "line": 11,
-      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand."
+      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand.",
+      "selection": {
+        "start": {
+          "line": 11,
+          "character": 1
+        },
+        "end": {
+          "line": 12,
+          "character": 142
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day4-observability-security-sre/lab-chaos/README.md",
-      "line": 5,
-      "description": "### Chaos experiment\n\nHypothesis first, then terminate a node and see whether you were right."
+      "description": "### Chaos experiment\n\nHypothesis first, then terminate a node and see whether you were right.",
+      "selection": {
+        "start": {
+          "line": 5,
+          "character": 1
+        },
+        "end": {
+          "line": 9,
+          "character": 41
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day4-observability-security-sre/lab-chaos/README.md",
-      "line": 11,
-      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand."
+      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand.",
+      "selection": {
+        "start": {
+          "line": 11,
+          "character": 1
+        },
+        "end": {
+          "line": 12,
+          "character": 196
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     }
   ]
 }

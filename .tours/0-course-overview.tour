@@ -11,38 +11,129 @@
     },
     {
       "file": "README.md",
-      "line": 7,
-      "description": "### Course map\n\nOne row per hands-on lab, in the order you'll meet them. The **Module** column is the section number in the Training Manual; the **Folder** column is where the lab lives."
+      "description": "### Course map\n\nOne row per hands-on lab, in the order you'll meet them. The **Module** column is the section number in the Training Manual; the **Folder** column is where the lab lives.",
+      "selection": {
+        "start": {
+          "line": 7,
+          "character": 1
+        },
+        "end": {
+          "line": 25,
+          "character": 79
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "README.md",
-      "line": 34,
-      "description": "### Layout\n\n- `setup/` — check your machine first\n- `sample-app/` — the one app we use all week\n- `dayN-*/` — one folder per lab\n- `day5-capstone/` — the final team project"
+      "description": "### Layout\n\n- `setup/` — check your machine first\n- `sample-app/` — the one app we use all week\n- `dayN-*/` — one folder per lab\n- `day5-capstone/` — the final team project",
+      "selection": {
+        "start": {
+          "line": 34,
+          "character": 1
+        },
+        "end": {
+          "line": 39,
+          "character": 87
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "setup/README.md",
-      "line": 1,
-      "description": "### Before Day 1\n\nRun the setup check. It confirms every tool on the Software Installation Checklist is installed and on your PATH."
+      "description": "### Before Day 1\n\nRun the setup check. It confirms every tool on the Software Installation Checklist is installed and on your PATH.",
+      "selection": {
+        "start": {
+          "line": 1,
+          "character": 1
+        },
+        "end": {
+          "line": 11,
+          "character": 89
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "sample-app/README.md",
-      "line": 1,
-      "description": "### The sample app\n\nA 3-tier Node.js app — presentation, application and data tiers — the same shape as the capstone (Manual §14.1). You containerise it on Day 2, ship it through a pipeline on Day 3, monitor it on Day 4 and build on it in the capstone."
+      "description": "### The sample app\n\nA 3-tier Node.js app — presentation, application and data tiers — the same shape as the capstone (Manual §14.1). You containerise it on Day 2, ship it through a pipeline on Day 3, monitor it on Day 4 and build on it in the capstone.",
+      "selection": {
+        "start": {
+          "line": 1,
+          "character": 1
+        },
+        "end": {
+          "line": 10,
+          "character": 82
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "sample-app/README.md",
-      "line": 12,
-      "description": "### Lab hooks\n\nSettings built into the app so labs can simulate real problems: a slow start for the probes lab, and error rate / latency for the canary gate and the Grafana dashboard."
+      "description": "### Lab hooks\n\nSettings built into the app so labs can simulate real problems: a slow start for the probes lab, and error rate / latency for the canary gate and the Grafana dashboard.",
+      "selection": {
+        "start": {
+          "line": 12,
+          "character": 1
+        },
+        "end": {
+          "line": 17,
+          "character": 79
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day1-cloud-foundations/lab-2.1-ec2-autoscaling/README.md",
-      "line": 1,
-      "description": "### How every lab is laid out\n\n- **Source** — where it comes from in the PDFs\n- **Objective** — what you'll do\n- **Deliverable** — what you show at the end\n- **Notes** — links to other labs\n- **Status** — what's built so far"
+      "description": "### How every lab is laid out\n\n- **Source** — where it comes from in the PDFs\n- **Objective** — what you'll do\n- **Deliverable** — what you show at the end\n- **Notes** — links to other labs\n- **Status** — what's built so far",
+      "selection": {
+        "start": {
+          "line": 1,
+          "character": 1
+        },
+        "end": {
+          "line": 12,
+          "character": 94
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "README.md",
-      "line": 41,
-      "description": "### Other repos\n\nTwo things live outside this repo:\n\n- `pr-practice` — where you open pull requests in Lab 7.4\n- your team's capstone repo, created from `day5-capstone/template`"
+      "description": "### Other repos\n\nTwo things live outside this repo:\n\n- `pr-practice` — where you open pull requests in Lab 7.4\n- your team's capstone repo, created from `day5-capstone/template`",
+      "selection": {
+        "start": {
+          "line": 41,
+          "character": 1
+        },
+        "end": {
+          "line": 44,
+          "character": 104
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     }
   ]
 }

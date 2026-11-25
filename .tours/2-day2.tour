@@ -6,33 +6,111 @@
   "steps": [
     {
       "file": "day2-containers-kubernetes/lab-4.5-multistage-docker/README.md",
-      "line": 5,
-      "description": "### Lab 4.5 — Multi-stage Docker build\n\nShrink the sample app's image by splitting build and runtime stages."
+      "description": "### Lab 4.5 — Multi-stage Docker build\n\nShrink the sample app's image by splitting build and runtime stages.",
+      "selection": {
+        "start": {
+          "line": 5,
+          "character": 1
+        },
+        "end": {
+          "line": 9,
+          "character": 36
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day2-containers-kubernetes/lab-4.5-multistage-docker/README.md",
-      "line": 11,
-      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand."
+      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand.",
+      "selection": {
+        "start": {
+          "line": 11,
+          "character": 1
+        },
+        "end": {
+          "line": 12,
+          "character": 47
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day2-containers-kubernetes/lab-probes/README.md",
-      "line": 5,
-      "description": "### Deployment & probes\n\nTune liveness and readiness probes so a slow-starting app isn't killed."
+      "description": "### Deployment & probes\n\nTune liveness and readiness probes so a slow-starting app isn't killed.",
+      "selection": {
+        "start": {
+          "line": 5,
+          "character": 1
+        },
+        "end": {
+          "line": 9,
+          "character": 55
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day2-containers-kubernetes/lab-probes/README.md",
-      "line": 11,
-      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand."
+      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand.",
+      "selection": {
+        "start": {
+          "line": 11,
+          "character": 1
+        },
+        "end": {
+          "line": 12,
+          "character": 96
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day2-containers-kubernetes/lab-6.3-helm/README.md",
-      "line": 5,
-      "description": "### Lab 6.3 — Helm\n\nInstall, upgrade and roll back a release."
+      "description": "### Lab 6.3 — Helm\n\nInstall, upgrade and roll back a release.",
+      "selection": {
+        "start": {
+          "line": 5,
+          "character": 1
+        },
+        "end": {
+          "line": 9,
+          "character": 46
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day2-containers-kubernetes/lab-6.3-helm/README.md",
-      "line": 11,
-      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand."
+      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand.",
+      "selection": {
+        "start": {
+          "line": 11,
+          "character": 1
+        },
+        "end": {
+          "line": 12,
+          "character": 169
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     }
   ]
 }

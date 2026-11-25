@@ -6,43 +6,147 @@
   "steps": [
     {
       "file": "day3-cicd-iac/lab-7.4-pr-review/README.md",
-      "line": 5,
-      "description": "### Lab 7.4 — Pull request review\n\nA small PR, reviewed by a partner against a checklist."
+      "description": "### Lab 7.4 — Pull request review\n\nA small PR, reviewed by a partner against a checklist.",
+      "selection": {
+        "start": {
+          "line": 5,
+          "character": 1
+        },
+        "end": {
+          "line": 9,
+          "character": 61
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day3-cicd-iac/lab-7.4-pr-review/README.md",
-      "line": 11,
-      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand."
+      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand.",
+      "selection": {
+        "start": {
+          "line": 11,
+          "character": 1
+        },
+        "end": {
+          "line": 12,
+          "character": 132
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day3-cicd-iac/lab-7.4-pr-review/review-checklist.md",
-      "line": 1,
-      "description": "The checklist your reviewer uses."
+      "description": "The checklist your reviewer uses.",
+      "selection": {
+        "start": {
+          "line": 1,
+          "character": 1
+        },
+        "end": {
+          "line": 7,
+          "character": 56
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day3-cicd-iac/lab-pipeline-canary/README.md",
-      "line": 5,
-      "description": "### Pipeline with a canary gate\n\nBuild, test, scan and deploy — with a canary before full rollout."
+      "description": "### Pipeline with a canary gate\n\nBuild, test, scan and deploy — with a canary before full rollout.",
+      "selection": {
+        "start": {
+          "line": 5,
+          "character": 1
+        },
+        "end": {
+          "line": 9,
+          "character": 46
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day3-cicd-iac/lab-pipeline-canary/README.md",
-      "line": 11,
-      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand."
+      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand.",
+      "selection": {
+        "start": {
+          "line": 11,
+          "character": 1
+        },
+        "end": {
+          "line": 14,
+          "character": 187
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day3-cicd-iac/lab-terraform-vpc/README.md",
-      "line": 5,
-      "description": "### Terraform VPC\n\nA reusable module for a two-AZ VPC with public and private subnets."
+      "description": "### Terraform VPC\n\nA reusable module for a two-AZ VPC with public and private subnets.",
+      "selection": {
+        "start": {
+          "line": 5,
+          "character": 1
+        },
+        "end": {
+          "line": 9,
+          "character": 45
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day3-cicd-iac/lab-terraform-vpc/README.md",
-      "line": 11,
-      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand."
+      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand.",
+      "selection": {
+        "start": {
+          "line": 11,
+          "character": 1
+        },
+        "end": {
+          "line": 12,
+          "character": 98
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day3-cicd-iac/demo-drift-payflow/README.md",
-      "line": 5,
-      "description": "### Demo — drift (PayFlow)\n\nThe workbook case study, live: a manual console change caught by `terraform plan`."
+      "description": "### Demo — drift (PayFlow)\n\nThe workbook case study, live: a manual console change caught by `terraform plan`.",
+      "selection": {
+        "start": {
+          "line": 5,
+          "character": 1
+        },
+        "end": {
+          "line": 9,
+          "character": 49
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     }
   ]
 }

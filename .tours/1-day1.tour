@@ -6,33 +6,111 @@
   "steps": [
     {
       "file": "day1-cloud-foundations/lab-2.1-ec2-autoscaling/README.md",
-      "line": 5,
-      "description": "### Lab 2.1 — EC2 Auto Scaling\n\nConsole **and** CLI, a 60% CPU target-tracking policy, then load to watch it scale out and in."
+      "description": "### Lab 2.1 — EC2 Auto Scaling\n\nConsole **and** CLI, a 60% CPU target-tracking policy, then load to watch it scale out and in.",
+      "selection": {
+        "start": {
+          "line": 5,
+          "character": 1
+        },
+        "end": {
+          "line": 9,
+          "character": 56
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day1-cloud-foundations/lab-2.1-ec2-autoscaling/README.md",
-      "line": 11,
-      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand."
+      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand.",
+      "selection": {
+        "start": {
+          "line": 11,
+          "character": 1
+        },
+        "end": {
+          "line": 12,
+          "character": 94
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day1-cloud-foundations/lab-2.5-lambda-thumbnail/README.md",
-      "line": 5,
-      "description": "### Lab 2.5 — Serverless thumbnail\n\nAn S3 upload triggers a Lambda that writes a thumbnail to a second bucket. Compare cold and warm starts."
+      "description": "### Lab 2.5 — Serverless thumbnail\n\nAn S3 upload triggers a Lambda that writes a thumbnail to a second bucket. Compare cold and warm starts.",
+      "selection": {
+        "start": {
+          "line": 5,
+          "character": 1
+        },
+        "end": {
+          "line": 9,
+          "character": 46
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day1-cloud-foundations/lab-2.5-lambda-thumbnail/README.md",
-      "line": 11,
-      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand."
+      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand.",
+      "selection": {
+        "start": {
+          "line": 11,
+          "character": 1
+        },
+        "end": {
+          "line": 12,
+          "character": 93
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day1-cloud-foundations/lab-iam-least-privilege/README.md",
-      "line": 5,
-      "description": "### Least-privilege IAM\n\nWrite a policy that allows only what a CI/CD pipeline needs — you'll use it again on Day 3."
+      "description": "### Least-privilege IAM\n\nWrite a policy that allows only what a CI/CD pipeline needs — you'll use it again on Day 3.",
+      "selection": {
+        "start": {
+          "line": 5,
+          "character": 1
+        },
+        "end": {
+          "line": 9,
+          "character": 47
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day1-cloud-foundations/lab-iam-least-privilege/README.md",
-      "line": 11,
-      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand."
+      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand.",
+      "selection": {
+        "start": {
+          "line": 11,
+          "character": 1
+        },
+        "end": {
+          "line": 12,
+          "character": 121
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     }
   ]
 }

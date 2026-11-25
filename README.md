@@ -27,9 +27,9 @@ Checklist) are the source of truth; every lab README cites the section it comes 
 ## Guided tours (CodeTour)
 
 Open this folder in VS Code and accept the prompt to install the recommended
-**CodeTour** extension (`vsls-contrib.codetour`). The **0 · Course overview** tour
-starts automatically; each day has its own tour in the CodeTour panel of the Explorer.
-Tour files live in `.tours/`.
+**CodeTour** extension (`vsls-contrib.codetour`), then run **CodeTour: Start Tour** from the
+Command Palette to begin **0 · Course overview**. Each day has its own tour in the CodeTour
+panel of the Explorer. Tour files live in `.tours/`.
 
 ## Layout
 

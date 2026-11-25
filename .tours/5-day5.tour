@@ -5,28 +5,93 @@
   "steps": [
     {
       "file": "day5-capstone/brief.md",
-      "line": 3,
-      "description": "### Minimum deliverables\n\nEvery row here is required. This is what the facilitators check."
+      "description": "### Minimum deliverables\n\nEvery row here is required. This is what the facilitators check.",
+      "selection": {
+        "start": {
+          "line": 3,
+          "character": 1
+        },
+        "end": {
+          "line": 12,
+          "character": 134
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day5-capstone/brief.md",
-      "line": 14,
-      "description": "### Implementation path\n\nGit → Terraform → Docker → Kubernetes → pipeline → Grafana. Get a thin end-to-end version working early, then add depth (§14.6)."
+      "description": "### Implementation path\n\nGit → Terraform → Docker → Kubernetes → pipeline → Grafana. Get a thin end-to-end version working early, then add depth (§14.6).",
+      "selection": {
+        "start": {
+          "line": 14,
+          "character": 1
+        },
+        "end": {
+          "line": 24,
+          "character": 46
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day5-capstone/brief.md",
-      "line": 29,
-      "description": "### Rubric\n\nHow you're assessed. Self-check against it before the demo."
+      "description": "### Rubric\n\nHow you're assessed. Self-check against it before the demo.",
+      "selection": {
+        "start": {
+          "line": 29,
+          "character": 1
+        },
+        "end": {
+          "line": 38,
+          "character": 78
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day5-capstone/brief.md",
-      "line": 40,
-      "description": "### Stretch goals\n\nFinished early? Pick **one** and do it well."
+      "description": "### Stretch goals\n\nFinished early? Pick **one** and do it well.",
+      "selection": {
+        "start": {
+          "line": 40,
+          "character": 1
+        },
+        "end": {
+          "line": 43,
+          "character": 19
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     },
     {
       "file": "day5-capstone/template/README.md",
-      "line": 1,
-      "description": "### Your team's repo\n\nCreate your team repo from this template, then fill in the architecture section first."
+      "description": "### Your team's repo\n\nCreate your team repo from this template, then fill in the architecture section first.",
+      "selection": {
+        "start": {
+          "line": 1,
+          "character": 1
+        },
+        "end": {
+          "line": 16,
+          "character": 58
+        }
+      },
+      "commands": [
+        "workbench.action.closeEditorsInOtherGroups",
+        "markdown.showPreviewToSide"
+      ]
     }
   ]
 }
