@@ -1,0 +1,30 @@
+# Node
+node_modules/
+dist/
+npm-debug.log*
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+.terraform.tfstate.lock.info
+*.auto.tfvars
+terraform.tfvars
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kubeconfig*
+
+# Lab outputs
+sbom*.json
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
