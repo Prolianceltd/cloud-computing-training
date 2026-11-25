@@ -1,0 +1,38 @@
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "1 · Day 1 — Cloud Computing Foundations",
+  "description": "Modules 1.0–3.0: EC2 Auto Scaling, a serverless thumbnail function and least-privilege IAM.",
+  "nextTour": "2 · Day 2 — Containerization & Kubernetes",
+  "steps": [
+    {
+      "file": "day1-cloud-foundations/lab-2.1-ec2-autoscaling/README.md",
+      "line": 5,
+      "description": "### Lab 2.1 — EC2 Auto Scaling\n\nConsole **and** CLI, a 60% CPU target-tracking policy, then load to watch it scale out and in."
+    },
+    {
+      "file": "day1-cloud-foundations/lab-2.1-ec2-autoscaling/README.md",
+      "line": 11,
+      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand."
+    },
+    {
+      "file": "day1-cloud-foundations/lab-2.5-lambda-thumbnail/README.md",
+      "line": 5,
+      "description": "### Lab 2.5 — Serverless thumbnail\n\nAn S3 upload triggers a Lambda that writes a thumbnail to a second bucket. Compare cold and warm starts."
+    },
+    {
+      "file": "day1-cloud-foundations/lab-2.5-lambda-thumbnail/README.md",
+      "line": 11,
+      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand."
+    },
+    {
+      "file": "day1-cloud-foundations/lab-iam-least-privilege/README.md",
+      "line": 5,
+      "description": "### Least-privilege IAM\n\nWrite a policy that allows only what a CI/CD pipeline needs — you'll use it again on Day 3."
+    },
+    {
+      "file": "day1-cloud-foundations/lab-iam-least-privilege/README.md",
+      "line": 11,
+      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand."
+    }
+  ]
+}

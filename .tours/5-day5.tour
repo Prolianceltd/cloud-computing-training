@@ -1,0 +1,32 @@
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "5 · Day 5 — Capstone",
+  "description": "Module 14.0: deploy a 3-tier web app to the cloud, in teams of 3–4.",
+  "steps": [
+    {
+      "file": "day5-capstone/brief.md",
+      "line": 3,
+      "description": "### Minimum deliverables\n\nEvery row here is required. This is what the facilitators check."
+    },
+    {
+      "file": "day5-capstone/brief.md",
+      "line": 14,
+      "description": "### Implementation path\n\nGit → Terraform → Docker → Kubernetes → pipeline → Grafana. Get a thin end-to-end version working early, then add depth (§14.6)."
+    },
+    {
+      "file": "day5-capstone/brief.md",
+      "line": 29,
+      "description": "### Rubric\n\nHow you're assessed. Self-check against it before the demo."
+    },
+    {
+      "file": "day5-capstone/brief.md",
+      "line": 40,
+      "description": "### Stretch goals\n\nFinished early? Pick **one** and do it well."
+    },
+    {
+      "file": "day5-capstone/template/README.md",
+      "line": 1,
+      "description": "### Your team's repo\n\nCreate your team repo from this template, then fill in the architecture section first."
+    }
+  ]
+}

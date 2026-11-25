@@ -1,0 +1,48 @@
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "0 · Course overview",
+  "description": "Start here: how the repo is organised and how it maps to the Training Manual.",
+  "isPrimary": true,
+  "nextTour": "1 · Day 1 — Cloud Computing Foundations",
+  "steps": [
+    {
+      "title": "Welcome",
+      "description": "## Welcome\n\nThis repo holds the hands-on material for **Cloud Computing & DevOps (PTSL-CN03-0012)**.\n\nThe PDFs — Training Manual, Learners Guide, Assessment Workbook and Software Installation Checklist — are the source of truth. Every lab here cites the section it comes from.\n\nUse the arrows (or `Ctrl+→`) to move through the tour."
+    },
+    {
+      "file": "README.md",
+      "line": 7,
+      "description": "### Course map\n\nOne row per hands-on lab, in the order you'll meet them. The **Module** column is the section number in the Training Manual; the **Folder** column is where the lab lives."
+    },
+    {
+      "file": "README.md",
+      "line": 34,
+      "description": "### Layout\n\n- `setup/` — check your machine first\n- `sample-app/` — the one app we use all week\n- `dayN-*/` — one folder per lab\n- `day5-capstone/` — the final team project"
+    },
+    {
+      "file": "setup/README.md",
+      "line": 1,
+      "description": "### Before Day 1\n\nRun the setup check. It confirms every tool on the Software Installation Checklist is installed and on your PATH."
+    },
+    {
+      "file": "sample-app/README.md",
+      "line": 1,
+      "description": "### The sample app\n\nA 3-tier Node.js app — presentation, application and data tiers — the same shape as the capstone (Manual §14.1). You containerise it on Day 2, ship it through a pipeline on Day 3, monitor it on Day 4 and build on it in the capstone."
+    },
+    {
+      "file": "sample-app/README.md",
+      "line": 12,
+      "description": "### Lab hooks\n\nSettings built into the app so labs can simulate real problems: a slow start for the probes lab, and error rate / latency for the canary gate and the Grafana dashboard."
+    },
+    {
+      "file": "day1-cloud-foundations/lab-2.1-ec2-autoscaling/README.md",
+      "line": 1,
+      "description": "### How every lab is laid out\n\n- **Source** — where it comes from in the PDFs\n- **Objective** — what you'll do\n- **Deliverable** — what you show at the end\n- **Notes** — links to other labs\n- **Status** — what's built so far"
+    },
+    {
+      "file": "README.md",
+      "line": 41,
+      "description": "### Other repos\n\nTwo things live outside this repo:\n\n- `pr-practice` — where you open pull requests in Lab 7.4\n- your team's capstone repo, created from `day5-capstone/template`"
+    }
+  ]
+}

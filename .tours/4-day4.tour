@@ -1,0 +1,33 @@
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "4 · Day 4 — Observability, Security & SRE",
+  "description": "Modules 10.0–12.0: SBOMs, a RED dashboard and a chaos experiment.",
+  "nextTour": "5 · Day 5 — Capstone",
+  "steps": [
+    {
+      "file": "day4-observability-security-sre/lab-11.5-sbom/README.md",
+      "line": 5,
+      "description": "### Lab 11.5 — SBOM & scan\n\nSyft lists what's inside an image; Grype checks it for known vulnerabilities."
+    },
+    {
+      "file": "day4-observability-security-sre/lab-red-dashboard/README.md",
+      "line": 5,
+      "description": "### RED dashboard\n\nPrometheus and Grafana showing Rate, Errors and Duration for the sample app."
+    },
+    {
+      "file": "day4-observability-security-sre/lab-red-dashboard/README.md",
+      "line": 11,
+      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand."
+    },
+    {
+      "file": "day4-observability-security-sre/lab-chaos/README.md",
+      "line": 5,
+      "description": "### Chaos experiment\n\nHypothesis first, then terminate a node and see whether you were right."
+    },
+    {
+      "file": "day4-observability-security-sre/lab-chaos/README.md",
+      "line": 11,
+      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand."
+    }
+  ]
+}

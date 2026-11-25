@@ -1,0 +1,38 @@
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "2 · Day 2 — Containerization & Kubernetes",
+  "description": "Modules 4.0–6.0: multi-stage Docker builds, probes and Helm.",
+  "nextTour": "3 · Day 3 — CI/CD & Infrastructure as Code",
+  "steps": [
+    {
+      "file": "day2-containers-kubernetes/lab-4.5-multistage-docker/README.md",
+      "line": 5,
+      "description": "### Lab 4.5 — Multi-stage Docker build\n\nShrink the sample app's image by splitting build and runtime stages."
+    },
+    {
+      "file": "day2-containers-kubernetes/lab-4.5-multistage-docker/README.md",
+      "line": 11,
+      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand."
+    },
+    {
+      "file": "day2-containers-kubernetes/lab-probes/README.md",
+      "line": 5,
+      "description": "### Deployment & probes\n\nTune liveness and readiness probes so a slow-starting app isn't killed."
+    },
+    {
+      "file": "day2-containers-kubernetes/lab-probes/README.md",
+      "line": 11,
+      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand."
+    },
+    {
+      "file": "day2-containers-kubernetes/lab-6.3-helm/README.md",
+      "line": 5,
+      "description": "### Lab 6.3 — Helm\n\nInstall, upgrade and roll back a release."
+    },
+    {
+      "file": "day2-containers-kubernetes/lab-6.3-helm/README.md",
+      "line": 11,
+      "description": "**Notes** — how this lab connects to the rest of the week, and anything a facilitator should check beforehand."
+    }
+  ]
+}

@@ -24,6 +24,13 @@ Checklist) are the source of truth; every lab README cites the section it comes 
 | 5 | 13.0 Culture | Lab 13.5 Transformation Roadmap | Paper exercise — no folder |
 | 5 | 14.0 Capstone | Deploy a 3-Tier Web App to the Cloud | `day5-capstone` |
 
+## Guided tours (CodeTour)
+
+Open this folder in VS Code and accept the prompt to install the recommended
+**CodeTour** extension (`vsls-contrib.codetour`). The **0 · Course overview** tour
+starts automatically; each day has its own tour in the CodeTour panel of the Explorer.
+Tour files live in `.tours/`.
+
 ## Layout
 
 - `setup/` — participant machine checks against the Software Installation Checklist.
